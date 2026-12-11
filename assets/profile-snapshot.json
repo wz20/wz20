@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-10 07:00 UTC",
+  "updated": "2026-12-11 00:25 UTC",
   "data": {
     "repos": [
       {
         "name": "huajuan-courseware",
         "description": "可交互课件 Skill：把知识点做成可离线操作的课堂实验，附地理、数学、物理、生物和化学五科示例。",
         "language": "JavaScript",
-        "stargazers_count": 1,
+        "stargazers_count": 2,
         "created_at": "2026-11-21T11:44:22Z",
-        "updated_at": "2026-11-23T02:29:40Z"
+        "updated_at": "2026-12-10T13:17:29Z"
       },
       {
         "name": "dsh-dafeiyu-dot",
@@ -1842,6 +1842,10 @@
             },
             {
               "date": "2026-12-10",
+              "contributionCount": 0
+            },
+            {
+              "date": "2026-12-11",
               "contributionCount": 0
             }
           ]
